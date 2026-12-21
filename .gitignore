@@ -25,3 +25,4 @@ data/raw/*
 
 data/processed/*
 !data/processed/.gitkeep
+*.egg-info/
